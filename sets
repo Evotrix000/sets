@@ -1,0 +1,20 @@
+set1 = {2,2,3,6,5,6,7,20,9,10}
+print(set1)
+set1.add(1)
+print(set1)
+set1.remove(2)
+print(set1)
+set2 = {1,2,3,4,5}
+set3 = {3,4,5,6,7}
+print(set2.union(set3))
+print(set2.intersection(set3))
+print(set2.difference(set3))
+print(set3.difference(set2))
+print(set2.symmetric_difference(set3))
+set4 = {3,4,5}
+print(set2.issuperset(set4))
+print(set4.issubset(set2))
+len(set4)
+print(len(set4))
+for number in set4:
+    print(number)
